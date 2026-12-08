@@ -29,6 +29,7 @@ input:focus,select:focus{border-color:var(--c)}
 .pills input:checked+span{background:var(--p);border-color:var(--p);color:#fff} .pills input:focus-visible+span{outline:2px solid var(--c)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px} @media(max-width:480px){.row2{grid-template-columns:1fr}}
 .consent{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:14px;font-size:13px;line-height:1.5;color:var(--mut)}
+.privacy{font-size:12.5px;line-height:1.55;color:var(--mut);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px} .privacy b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
 .consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--p)}
 button{width:100%;font:inherit;font-size:16px;font-weight:700;color:#fff;background:var(--t);border:none;border-radius:14px;padding:15px;cursor:pointer;margin-top:6px;transition:opacity .15s}
 button:disabled{opacity:.6;cursor:wait}
@@ -59,7 +60,8 @@ button:disabled{opacity:.6;cursor:wait}
 <div class="f"><span class="lbl">Best time to reach you <small>(optional)</small></span><div class="pills"><label><input type="radio" name="time" value="Morning" ><span>Morning</span></label><label><input type="radio" name="time" value="Afternoon" ><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening" ><span>Evening</span></label></div></div>
 <div class="f"><span class="lbl">What would you like to discuss? <small>(optional)</small></span><div class="pills"><label><input type="radio" name="topic" value="Dosing and starting patients" ><span>Dosing and starting patients</span></label><label><input type="radio" name="topic" value="Patient case discussion" ><span>Patient case discussion</span></label><label><input type="radio" name="topic" value="Webinar / CME" ><span>Webinar / CME</span></label><label><input type="radio" name="topic" value="Other" ><span>Other</span></label></div></div>
 <div class="f"><label for="scfhs">SCFHS registration number <small>(optional)</small></label><input type="text" id="scfhs" name="scfhs" inputmode="numeric"></div>
-<label class="consent"><input type="checkbox" id="consent" name="consent" value="Yes" required><span>I agree that EVA Pharma may contact me and store these details for this purpose, in line with the Saudi Personal Data Protection Law (PDPL). <span class="req">*</span></span></label>
+<div class="privacy"><b>Privacy notice</b>EVA Pharma collects these details only to arrange contact with your EVA Pharma representative about TriGutirek XR. They are stored securely, used only for this purpose, not shared outside EVA Pharma, and kept only as long as needed for it. You can ask us at any time to update or delete your details, or to stop contacting you, by replying to our WhatsApp message.</div>
+<label class="consent"><input type="checkbox" id="consent" name="consent" value="Yes" required><span>I have read the privacy notice and agree that EVA Pharma may contact me and store these details for this purpose. <span class="req">*</span></span></label>
 <button type="submit" id="btn">Send my request</button>
 <div class="err" id="err"></div>
 </form>
